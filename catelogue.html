@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <title>Shuvaprasanna New e-Catelogue</title>
+</head>
+
+<body>
+  <div class="logo-container">
+    <img src="EyeWithinArt.png" alt="EyeWithinArt" width="200" height="130">
+  </div>
+  <div class="control-bar">   
+    <div class="controls left-controls">
+        <div>
+          <button id="reset" title="Reset"><i class="fas fa-history"></i></button>
+        </div>
+      <div class="zoom-controls">
+        <button id="zoomOut" title="Zoom Out"><i class="fas fa-search-minus"></i></button>
+        <select id="zoomLevel" title="Zoom Level">
+          <option value="0.5">50%</option>
+          <option value="1" selected>100%</option>
+          <option value="1.5">150%</option>
+          <option value="2">200%</option>
+        </select>
+        <button id="zoomIn" title="Zoom In"><i class="fas fa-search-plus"></i></button>
+      </div>
+    </div>
+    <div class="controls center-controls">
+      <button id="first" title="First Page"><i class="fas fa-step-backward"></i></button>
+      <button id="prev" title="Previous Page"><i class="fas fa-chevron-left"></i></button>
+      <div class="page-info">
+        <input type="text" id="currentPage" value="1" /> / <span id="totalPages">0</span>
+      </div>
+      <button id="next" title="Next Page"><i class="fas fa-chevron-right"></i></button>
+      <button id="last" title="Last Page"><i class="fas fa-step-forward"></i></button>
+    </div>
+    <div class="controls right-controls">
+      <button id="rotate" title="Rotate"><i class="fas fa-undo"></i></button>
+      <button id="share" title="Share"><i class="fas fa-share-alt"></i></button>
+      <button id="download" title="Download"><i class="fas fa-download"></i></button>
+      <button id="fullscreen" title="Full Screen"><i class="fas fa-expand"></i></button>
+    </div>
+  </div>
+  <div class="flipbook-container">
+    <div class="flipbook">
+      <div class="hard">
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-0.jpg" alt="Cover" />
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-1.jpg" alt="" />
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-2.jpg" alt="" />
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-3.jpg" alt="" />
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-5.jpg" alt="" />
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-6.jpg" alt="" />
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-7.jpg" alt="" />
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-8.jpg" alt="" />
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-9.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-10.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-11.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-12.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-13.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-14.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-15.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-16.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-17.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-18.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-19.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-20.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-21.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-22.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-23.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-24.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-25.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-26.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-27.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-28.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-29.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-30.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-31.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-32.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-33.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-34.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-35.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-36.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-37.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-38.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-39.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-40.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-41.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-42.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-43.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-44.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-45.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-46.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-47.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-48.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-49.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-50.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-51.jpg" alt="" />
+
+      </div>
+      <div>
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-52.jpg" alt="" />
+
+      </div>
+      <div class="hard">
+        <h2 style="color: chocolate;">Thank You</h2>
+        <span style="color: coral;">~ Goutam Das</span>
+      </div>
+      <div class="hard">
+        <img src="images/Shuvaprasanna Broucher_1740981631-images-53.jpg" alt="Back Cover" />
+      </div>
+    </div>
+
+    <script src="jquery.js"></script>
+    <script src="turn.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <script src="script.js">
+      $(document).ready(function () {
+        const flipbook = $(".flipbook");
+        // Get total pages
+        const pages = flipbook.children().length;
+
+        flipbook.turn({
+          acceleration: true,
+          display: 'double',
+          gradients: true,
+          elevation: 50,
+          duration: 1000,
+          page: 1,
+          when: {
+            first: function (e) {
+              const book = $(this);
+              book.addClass('cover-page');
+              book.removeClass('back-cover');
+              book.css('box-shadow', 'none');
+            },
+            start: function (e, page) {
+              const book = $(this);
+              if (page == 1 || page == pages) {
+                book.addClass(page == 1 ? 'cover-page' : 'back-cover');
+                book.removeClass(page == 1 ? 'back-cover' : 'cover-page');
+                book.css('box-shadow', 'none');
+              } else {
+                book.removeClass('cover-page back-cover');
+                book.css('box-shadow', '0 10px 20px rgba(0,0,0,0.2)');
+              }
+            },
+            turning: function (e, page, view) {
+              const book = $(this);
+              if (page == 1 || page == pages) {
+                book.addClass(page == 1 ? 'cover-page' : 'back-cover');
+                book.removeClass(page == 1 ? 'back-cover' : 'cover-page');
+                book.css('box-shadow', 'none');
+              } else {
+                book.removeClass('cover-page back-cover');
+                book.css('box-shadow', '0 10px 20px rgba(0,0,0,0.2)');
+              }
+            },
+            turned: function (e, page) {
+              const book = $(this);
+              if (page == 1 || page == pages) {
+                book.addClass(page == 1 ? 'cover-page' : 'back-cover');
+                book.removeClass(page == 1 ? 'back-cover' : 'cover-page');
+                book.css('box-shadow', 'none');
+              } else {
+                book.removeClass('cover-page back-cover');
+                book.css('box-shadow', '0 10px 20px rgba(0,0,0,0.2)');
+              }
+            }
+          }
+        });
+
+        // Add keyboard navigation
+        $(document).keydown(function (e) {
+          if (e.keyCode == 37) // left arrow
+            $('.flipbook').turn('previous');
+          else if (e.keyCode == 39) // right arrow
+            $('.flipbook').turn('next');
+        });
+      });
+
+
+
+    </script>
+</body>
+
+</html>
