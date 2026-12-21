@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>The Winter Canvas | Eye Within Art · 360° Catalogue</title>
+<meta name="description" content="Turn the red hardcover, read the spine and see both covers of The Winter Canvas, Eye Within Art’s January 2027 auction catalogue.">
+<meta name="theme-color" content="#fffdfa">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Winter Canvas | Eye Within Art">
+<meta property="og:description" content="Open the 360° catalogue and explore the covers. 11–13 January 2027.">
+<meta property="og:url" content="https://eyewithin.github.io/flipbook/winter-canvas-2027/">
+<meta property="og:image" content="https://eyewithin.github.io/flipbook/winter-canvas-2027/cover.jpg">
+<meta property="og:image:width" content="1586">
+<meta property="og:image:height" content="992">
+<meta property="og:image:alt" content="Front and back of the red catalogue on walnut">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b61619' rx='10'/%3E%3Cpath d='M6 23Q32 46 58 23Q32 61 6 23' fill='%23fff9ed'/%3E%3C/svg%3E">
+<link rel="preload" href="cover.jpg" as="image">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fffdfa;color:#29211e;font:400 16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main{max-width:1240px;margin:auto;padding:0 clamp(14px,3vw,45px) max(16px,env(safe-area-inset-bottom))}
+header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;min-height:84px}
+header canvas{display:block;max-width:100%;width:165px;height:auto}
+h1{font:normal clamp(27px,3vw,39px)/1.16 Georgia,"Times New Roman",serif;margin:0;letter-spacing:-.035em}
+.date{font:500 14px/1.4 system-ui;justify-self:end;letter-spacing:.03em;color:#675a54;font-variant-numeric:tabular-nums}
+footer{border-top:1px solid #e3d9d3;color:#635551;text-align:center;margin-top:12px;padding-top:12px;font-size:14px}
+footer span{margin:0 7px;color:#8f7b72}
+[hidden]{display:none!important}
+@media(max-width:700px){header{grid-template-columns:auto 1fr;gap:12px;padding:14px 0 13px}header canvas{width:133px}h1{grid-column:1/-1;grid-row:2;text-align:center;font-size:30px}.date{font-size:13px;letter-spacing:0}footer{font-size:13px}footer span{margin:0 3px}}
+@media(max-width:365px){header canvas{width:113px}.date{font-size:12px}header{gap:8px}h1{font-size:27px}}
+</style>
+</head>
+<body>
+<main>
+<header><canvas id="wordmark" width="224" height="55" role="img" aria-label="Eye Within Art"></canvas><h1>The Winter Canvas</h1><div class="date">11–13 January 2027</div></header>
+<div id="ewa360" role="region" aria-label="The Winter Canvas, interactive hardback">
+<style>
+#ewa360{container-type:inline-size;--wc-ink:#4e271a;--wc-red:#9c2019;box-sizing:border-box;width:100%;font-family:system-ui,-apple-system,sans-serif}
+#ewa360 *{box-sizing:border-box}
+#ewa360 .desk{position:relative;isolation:isolate;overflow:hidden;width:100%;height:425px;height:clamp(350px,73cqw,600px);background:#683919;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#ewa360 .desk.moving{cursor:grabbing}
+#ewa360 .stage,#ewa360 .surface,#ewa360 .shadows,#ewa360 .pool,#ewa360 .ref{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#ewa360 .ref{object-fit:contain;max-width:none;z-index:7}
+#ewa360 .stage{perspective-origin:50% 50%;transform-style:preserve-3d}
+#ewa360 .volume{position:absolute;top:50%;left:50%;width:0;height:0;transform-style:preserve-3d;transform-origin:0 0;will-change:transform}
+#ewa360 .plane{position:absolute;display:block;max-width:none;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform-origin:center;overflow:hidden;pointer-events:none}
+#ewa360 .plane canvas{display:block;width:100%;max-width:none;height:100%}
+#ewa360 .plane:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,237,204,var(--shine,0)),transparent 66%),rgba(40,8,0,var(--dim,0));box-shadow:inset 0 0 3px rgba(28,3,0,.3)}
+#ewa360 .pool{transition:opacity .5s;opacity:.2;background:radial-gradient(ellipse at 50% 43%,transparent 26%,rgba(28,9,0,.18) 61%,rgba(16,5,0,.68) 98%)}
+#ewa360 .desk.dusk .pool{opacity:1;background:radial-gradient(ellipse at 48% 40%,rgba(255,164,60,.11) 3%,rgba(111,41,0,.15) 36%,rgba(21,3,0,.61) 77%,rgba(18,5,0,.78))}
+#ewa360 .bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 10px;padding-top:10px}
+#ewa360 .modes,#ewa360 .ops{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+#ewa360 .mode,#ewa360 .control{border:1px solid transparent;margin:0;font:500 14px/1.2 system-ui;min-height:44px;padding:8px 12px;display:flex;align-items:center;justify-content:center;border-radius:6px;background:transparent;color:inherit;cursor:pointer;white-space:nowrap}
+#ewa360 .mode:hover,#ewa360 .control:hover{background:rgba(154,110,85,.1)}
+#ewa360 .mode[aria-pressed="true"]{color:light-dark(#8b1c14,#ffd5bf);background:light-dark(#f7e9e3,#503832)}
+#ewa360 .main{background:#922119;color:#fff9f3;min-width:108px}
+#ewa360 .main:hover{background:#751710}
+#ewa360 .control.light{border-color:rgba(145,125,105,.36)}
+#ewa360 button:focus-visible,#ewa360 input:focus-visible{outline:2px solid #c2643b;outline-offset:2px}
+#ewa360 .sliders{display:flex;flex-wrap:wrap;gap:18px;width:100%;padding:10px 4px 3px}
+#ewa360 .sliders label{display:flex;gap:9px;align-items:center;font:400 14px/1.4 system-ui;min-width:0;flex:1 1 160px;min-height:32px}
+#ewa360 .sliders input[type="range"]{width:0;flex:1;min-width:52px;margin:0;accent-color:#a12a1d;cursor:ew-resize}
+#ewa360 output{min-width:40px;text-align:right;font-variant-numeric:tabular-nums}
+#ewa360 .readout{position:absolute;bottom:5%;left:4%;right:4%;text-align:center;pointer-events:none;font:500 13px/1.5 system-ui;letter-spacing:.06em;color:#fffbea;text-shadow:0 1px 4px #210b00,0 0 10px #200700}
+#ewa360 .a11y{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@container(max-width:590px){#ewa360 .bar{justify-content:center;gap:6px}#ewa360 .modes{width:100%;justify-content:space-between;gap:0}#ewa360 .mode{padding:7px 8px;min-width:44px}#ewa360 .ops{gap:8px}#ewa360 .sliders{gap:3px 14px}#ewa360 .desk{height:clamp(340px,108cqw,500px)}}
+@container(max-width:335px){#ewa360 .mode{padding:6px 4px}#ewa360 .control{min-height:44px}}
+#ewa360 .desk{height:clamp(340px,min(66cqw,calc(100svh - 255px)),800px)}
+#ewa360 .bar{padding-top:14px}
+#ewa360 .mode[aria-pressed=true]{color:#8c1a15;background:#f7e7e2}
+#ewa360 .main{background:#a71b1a;letter-spacing:.01em}
+#ewa360 .main:before{content:"";border-left:10px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent;margin-right:10px}
+#ewa360 .main[aria-pressed=true]:before{border:0;border-left:3px solid currentColor;border-right:3px solid currentColor;width:9px;height:12px}
+#ewa360 .control:active,#ewa360 .mode:active{transform:scale(.98)}
+#ewa360 .main,#ewa360 .control.light,#ewa360 .mode{font-size:15px}
+#ewa360 .ops{gap:10px}
+#ewa360 .mode{padding:10px 16px}
+#ewa360 .sliders{gap:40px;padding:10px 4px 2px}
+#ewa360 .sliders label{font-size:15px}
+#ewa360 input[type="range"]{height:30px}
+#ewa360 .desk,.mode,.control{border-radius:6px}
+@container(max-width:715px){
+ #ewa360 .bar{justify-content:center;gap:7px;padding-top:9px}
+ #ewa360 .modes{width:100%;justify-content:space-between;gap:0}
+ #ewa360 .mode{padding:8px 10px}
+ #ewa360 .ops{flex:1 1 100%}
+ #ewa360 .control{flex:1}
+ #ewa360 .sliders{gap:4px 16px;padding:7px 0 0}
+ #ewa360 .sliders label{gap:6px;font-size:14px;flex-basis:135px}
+ #ewa360 .sliders input[type="range"]{min-width:0}
+ #ewa360 .desk{height:clamp(314px,min(121cqw,calc(100svh - 317px)),600px)}
+}
+@container(max-width:350px){#ewa360 .mode{font-size:14px;padding:6px}#ewa360 .sliders{gap:0 10px}#ewa360 .control{font-size:14px!important}}
+@media(max-height:530px) and (orientation:landscape){header{min-height:54px}h1{font-size:23px}#ewa360 .desk{height:clamp(248px,calc(100svh - 119px),390px)}}
+@media(prefers-reduced-motion:reduce){#ewa360 .pool{transition:none}}
+</style>
+<div class="desk" aria-label="Rotate the book by dragging. Pinch to zoom. Double tap to reset." role="group">
+<img class="ref" alt="Eye Within Art. Red hardcover of The Winter Canvas showing the white crescent and golden field, with a woman and fawn on the reverse." src="cover.jpg">
+<canvas class="surface" aria-hidden="true"></canvas>
+<canvas class="shadows" aria-hidden="true"></canvas>
+<div class="stage" aria-hidden="true"></div>
+<div class="pool"></div>
+<div class="readout" hidden>EYE WITHIN ART<br>THE WINTER CANVAS &nbsp; | &nbsp; 11–13 JANUARY 2027</div>
+</div>
+<div class="bar">
+<div class="modes" role="group" aria-label="Camera position">
+<button type="button" class="mode" data-view="table" aria-pressed="true">Table</button>
+<button type="button" class="mode" data-view="front" aria-pressed="false">Front</button>
+<button type="button" class="mode" data-view="spine" aria-pressed="false">Spine</button>
+<button type="button" class="mode" data-view="back" aria-pressed="false">Back</button>
+<button type="button" class="mode" data-view="pair" aria-pressed="false">Pair</button>
+</div>
+<div class="ops">
+<button type="button" class="control main" aria-pressed="false">Play 360°</button>
+<button type="button" class="control light" aria-label="Switch to evening light" aria-pressed="false">Evening light</button>
+</div>
+</div>
+<div class="sliders">
+<label>Turn<input type="range" class="turn" min="0" max="360" step="1" value="22" aria-label="Rotation in degrees"><output class="degrees">22°</output></label>
+<label>Zoom<input type="range" class="zoom" min="75" max="240" step="1" value="100" aria-label="Zoom percentage"><output class="percent">100%</output></label>
+</div>
+<div class="a11y" aria-live="polite"></div>
+</div><footer>Drag to rotate<span>·</span>Pinch to zoom<span>·</span>Double-tap to reset</footer>
+<noscript>Turn on JavaScript to rotate the catalogue. The front and back covers are shown above.</noscript>
+</main>
+<script>
+(()=>{
+'use strict';
+const box=document.getElementById('ewa360'),get=s=>box.querySelector(s),
+stage=get('.stage'),desk=get('.desk'),surface=get('.surface'),shade=get('.shadows'),
+pic=get('.ref'),turn=get('.turn'),zoom=get('.zoom'),play=get('.main'),light=get('.light'),labels=Array.from(box.querySelectorAll('.mode'));
+const rad=Math.PI/180,cos=a=>Math.cos(a*rad),sin=a=>Math.sin(a*rad),clamp=(a,l,h)=>Math.min(h,Math.max(l,a)),norm=a=>((a%360)+360)%360,
+lerp=(x,y,t)=>x+(y-x)*t,smooth=t=>t*t*(3-2*t),reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mk=(name,cls,parent)=>{const el=document.createElement(name);el.className=cls;if(parent)parent.appendChild(el);return el};
+function canvas(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+function bands(c,a,b,x,y,stops){const g=c.createLinearGradient(a,b,x,y);for(const k of stops)g.addColorStop(k[0],k[1]);return g}
+let seed=73291;function rnd(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+let w,h,unit,dpr,lit=false,ready=false,books=[],state=[22,31,-19,0,1,0,0,0],mode='table',anim=null,frameId=0,active=false,progress=0,moved=0;
+const views={table:[22,31,-19,0,1,0,0,0],front:[0,0,0,0,1,0,0,0],spine:[90,0,-90,0,1,0,0,1],back:[180,0,0,0,1,0,0,0],pair:[0,15,-3,1,1,0,0,0]};
+function table(){
+ const c=surface.getContext('2d'),W=surface.width,H=surface.height;
+ const tile=canvas(1586,992),cx=tile.getContext('2d',{willReadFrequently:true});cx.drawImage(pic,0,0);
+ const a=cx.getImageData(0,0,1586,992).data;
+ const tw=1160,th=820,base=canvas(tw,th),b=base.getContext('2d'),im=b.createImageData(tw,th),data=im.data;
+ const fold=(x,L)=>{let k=(x+L*100)%(2*L);return k>L?2*L-k:k};
+ for(let y=0,i=0;y<th;y++){
+   for(let x=0;x<tw;x++,i+=4){
+     const f=x/tw,v=y/th,Z=(f-.5)*(1-.19*(v-.5));
+     const gy=y*.69+36*Z+6*Math.sin(Z*6.2+v*3)+4*Math.cos(Z*3.8-v*9);
+     const u=Z*1310+655+26*Math.cos(v*5.7)+Math.sin(gy*.028)*31;
+     const a1=(Math.floor(4+fold(gy,54))*1586+Math.floor(153+fold(u,1400)))*4;
+     const a2=(Math.floor(958+fold(.57*gy+Math.sin(v*8+Z*1.8)*5,31))*1586+Math.floor(12+fold(u*1.12+v*500,1392)))*4;
+     const a3=(Math.floor(242+fold(gy*.93+78*Z,740))*1586+Math.floor(4+fold(u*.23+10*Math.sin(v*8),134)))*4;
+     const grain=(rnd()-.5)*7+Math.sin(gy*.22+Z*7)*1.6;
+     const stripe=.5+.27*Math.sin(gy*.026+u*.001);
+     for(let j=0;j<3;j++){
+       let raw=(a[a1+j]*stripe+a[a2+j]*(1-stripe))*.76+a[a3+j]*.24;
+       data[i+j]=raw*[.87,.98,1.17][j]+[1,4,6][j]+grain
+     } data[i+3]=255
+   }
+ }
+ b.putImageData(im,0,0);c.drawImage(base,0,0,W,H);
+ function prop(sx,sy,sw,sh,dx,dy,k,gradient){
+  const temp=canvas(sw,sh),ct=temp.getContext('2d');ct.drawImage(pic,sx,sy,sw,sh,0,0,sw,sh);
+  ct.globalCompositeOperation='destination-in';ct.fillStyle=gradient(ct);ct.fillRect(0,0,sw,sh);
+  c.drawImage(temp,dx,dy,sw*k,sh*k)
+ }
+ const k=Math.min(H/772,W/1050);
+ prop(0,0,160,260,0,0,k,c=>{let x=c.createRadialGradient(0,42,94,0,42,155);x.addColorStop(0,'#000');x.addColorStop(.61,'#000');x.addColorStop(1,'transparent');return x});
+ prop(1424,628,162,364,W-162*k,H-364*k,k,c=>bands(c,15,234,135,275,[[0,'transparent'],[.15,'transparent'],[.61,'#000'],[1,'#000']]));
+ const pool=c.createRadialGradient(W*.45,H*.45,H*.16,W*.45,H*.48,Math.max(W,H)*.7);
+ pool.addColorStop(0,'rgba(255,209,142,.08)');pool.addColorStop(.62,'rgba(38,10,0,.08)');pool.addColorStop(1,'rgba(24,6,0,.57)');c.fillStyle=pool;c.fillRect(0,0,W,H);
+ c.fillStyle=bands(c,0,0,W,.45*H,[[0,'rgba(39,14,0,.1)'],[.07,'rgba(255,222,160,.14)'],[.16,'rgba(255,221,178,.10)'],[.20,'rgba(44,14,2,.24)'],[.238,'rgba(44,14,2,.23)'],[.278,'rgba(254,209,141,.09)'],[.55,'transparent'],[.78,'rgba(20,6,0,.15)'],[1,'rgba(20,6,0,.38)']]);c.fillRect(0,0,W,H);
+}
+function cover(rear){
+ const tex=canvas(900,1180),c=tex.getContext('2d');
+ c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+ c.drawImage(pic,rear?806:180,79,597,781,0,0,900,1180);
+ c.fillStyle=bands(c,0,0,0,1180,[[0,'#fff1d686'],[.004,'#fedda225'],[.016,'transparent'],[.989,'transparent'],[.996,'#4510032c'],[1,'#36060480']]);c.fillRect(0,0,900,1180);
+ c.fillStyle=bands(c,0,0,900,0,[[0,'#fad49940'],[.004,'#ffdaa422'],[.011,'transparent'],[.985,'transparent'],[.998,'#4a15043f'],[1,'#410507b8']]);c.fillRect(0,0,900,1180);return tex
+}
+function spinTexture(){
+ const tex=canvas(2000,156),c=tex.getContext('2d');
+ c.fillStyle=bands(c,0,0,0,156,[[0,'#640407'],[.025,'#9b0408'],[.08,'#ce191c'],[.195,'#e32a28'],[.42,'#cd1116'],[.69,'#b90810'],[.90,'#a2040b'],[1,'#660306']]);c.fillRect(0,0,2000,156);
+ for(let i=0;i<43000;i++){c.fillStyle=rnd()>.52?'#fcb87d21':'#4c020821';c.fillRect(2000*rnd(),156*rnd(),rnd()*3,1.2)}
+ const logo=canvas(151,29),l=logo.getContext('2d');l.drawImage(pic,286,128,151,29,0,0,151,29);
+ const mask=l.getImageData(0,0,151,29);for(let i=0;i<mask.data.length;i+=4){const alpha=clamp((mask.data[i+1]-59)*1.6,0,255);mask.data[i]=255;mask.data[i+1]=249;mask.data[i+2]=227;mask.data[i+3]=alpha}
+ l.putImageData(mask,0,0);c.drawImage(logo,99,36,411,80);
+ const line='THE WINTER CANVAS  |  11–13 JANUARY 2027';
+ c.fillStyle='#fff7e7';c.textBaseline='middle';c.font='500 49px Arial, sans-serif';
+ const width=c.measureText(line).width,gap=(1235-width)/(line.length-1);
+ let x=655;for(let s of line){c.fillText(s,x,80);x+=c.measureText(s).width+gap}
+ return tex;
+}
+function paperTexture(){
+ const t=canvas(108,1520),c=t.getContext('2d');
+ c.fillStyle='#f8edcf';c.fillRect(0,0,108,1520);
+ for(let i=0;i<108;i++){c.fillStyle='rgba(96,49,16,'+(.03+rnd()*.18+(i%14===4 ? .16 : 0))+')';c.fillRect(i,0,1,1520)}
+ c.fillStyle=bands(c,0,0,108,0,[[0,'#371908c0'],[.06,'#66371439'],[.17,'transparent'],[.51,'#eca35c18'],[.91,'#82401926'],[1,'#2f1608ce']]);c.fillRect(0,0,108,1520);
+ c.fillStyle=bands(c,0,0,0,1520,[[0,'#67310457'],[.025,'transparent'],[.4,'#fff8da25'],[.955,'transparent'],[1,'#7b4a1655']]);c.fillRect(0,0,108,1520);return t;
+}
+const materials={};
+function book(){
+ const el=mk('div','volume',stage),parts=[];
+ function plane(w,h,x,y,z,rot,ink,n,r=0){
+  const div=mk('div','plane',el);
+  Object.assign(div.style,{width:w+'px',height:h+'px',left:-w/2+'px',top:-h/2+'px',transform:'translate3d('+x+'px,'+y+'px,'+z+'px) '+rot,borderRadius:r+'px'});
+  if(typeof ink==='string')div.style.background=ink;
+  else{const tex=canvas(ink.width,ink.height);tex.getContext('2d').drawImage(ink,0,0);div.appendChild(tex)}
+  parts.push({div,n})
+ }
+ const edge='linear-gradient(90deg,#660303,#c81917 10%,#b7080e 68%,#660205)';
+ for(let i of [-1,1]){
+  plane(760,1000,0,0,39*i,i===1?'':'rotateY(180deg)',i===1?materials.front:materials.back,[0,0,i],5);
+  plane(759,999,0,0,29*i,i===1?'rotateY(180deg)':'','#77050b',[0,0,-i],4);
+  plane(10,998,380,0,34*i,'rotateY(90deg)',edge,[1,0,0],1.8);
+  for(let j of [-1,1])plane(10,759,0,j*500,i*34,'rotateX('+(-j*90)+'deg) rotateZ(90deg)',edge,[0,j,0],1.6)
+ }
+ plane(58.5,981,369,0,0,'rotateY(90deg)',materials.pages,[1,0,0]);
+ for(let i of [-1,1]){
+  plane(58.5,748,-5,490*i,0,'rotateX('+(-i*90)+'deg) rotateZ(90deg)',materials.pages,[0,i,0]);
+  plane(74,12,-374,499.7*i,0,'rotateX('+(-i*90)+'deg) rotateZ(90deg)','#7f0308',[0,i,0],2)
+ }
+ plane(1000,78.2,-380.2,0,0,'rotateY(-90deg) rotateZ(90deg)',materials.spine,[-1,0,0],4);
+ return {el,parts};
+}
+function rotate(v,a,b,r){
+ const x=v[0]*cos(a)+v[2]*sin(a),z=-v[0]*sin(a)+v[2]*cos(a);
+ const y=v[1]*cos(b)-z*sin(b);
+ return [x*cos(r)-y*sin(r),x*sin(r)+y*cos(r),v[1]*sin(b)+z*cos(b)]
+}
+function dot(a,b){return a[0]*b[0]+a[1]*b[1]+a[2]*b[2]}
+function hull(pts){
+ const ps=pts.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+ function half(verts){let t=[];for(const p of verts){
+   while(t.length>=2){let a=t[t.length-2],b=t[t.length-1];if((b[0]-a[0])*(p[1]-a[1])-(b[1]-a[1])*(p[0]-a[0])>0)break;t.pop()}
+   t.push(p)
+  }t.pop();return t}
+ return half(ps).concat(half(ps.reverse()))
+}
+const corners=[];for(let i of [-380,380])for(let j of [-500,500])for(let k of [-39,39])corners.push([i,j,k]);
+function shadow(c,a,b,r,s,ox,oy,P,contact){
+ let v=corners.map(p=>rotate(p,a,b,r));
+ let N=rotate([0,0,1],contact,b,r),sun=lit?[-.88,-.51,1.58]:[-.53,-.84,1.82];
+ if(N[2]<.45)N=[0,-.32,.95];
+ let foot=Math.max(...v.map(p=>dot(p,N)))+2;
+ const cast=(L,amount,blur,color)=>{
+   let poly=hull(v.map(p=>{const k=amount*(dot(p,N)+foot)/Math.max(.6,dot(L,N));
+     const scale=s*P/(P-s*(p[2]-k*L[2]));return [w/2+ox+scale*(p[0]-k*L[0]),h/2+oy+scale*(p[1]-k*L[1])]
+   }));
+   c.save();
+   c.shadowColor=color;c.shadowBlur=Math.max(1,blur*s*dpr);
+   c.shadowOffsetX=5200*dpr;c.fillStyle='#180802';c.translate(-5200,0);
+   c.beginPath();poly.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.closePath();c.fill();c.restore()
+ };
+ cast(sun,1,29+foot*.23,'rgba(22,5,0,.47)');
+ cast(sun,.45,11+foot*.25,'rgba(19,5,0,.44)');
+ cast([0,0,1],.6,3+foot*.075,'rgba(31,10,0,'+clamp(.86-foot*.0023,.035,.75)+')')
+}
+function place(obj,a,b,r,s,dx,dy,P,ct,contact){
+ obj.el.style.display='block';
+ obj.el.style.transform='translate3d('+dx+'px,'+dy+'px,0) rotateZ('+r+'deg) rotateX('+b+'deg) rotateY('+a+'deg) scale3d('+s+','+s+','+s+')';
+ const lighting=lit?[-.48,-.28,.84]:[-.28,-.46,.83];
+ const sides={};
+ for(let part of obj.parts){
+   const {div,n}=part,key=n.join(',');
+   if(!sides[key]){
+     const normal=rotate(n,a,b,r);
+     let l=dot(normal,lighting);
+     sides[key]=[clamp(.255-.31*l+(lit ? .10 : 0),0,.57),clamp(.11*l+.11*normal[0]-.045,0,.12)]
+   }
+   const [d,e]=sides[key];div.style.setProperty('--dim',d.toFixed(3));div.style.setProperty('--shine',e.toFixed(3))
+ }
+ shadow(ct,a,b,r,s,dx,dy,P,contact)
+}
+function draw(){
+ if(!ready||!w||!h)return;
+ const [a,b,r,pair,q,x,y,spine]=state;
+
+ let length=Math.min(h*.781,w*.866);
+ const duo=Math.min(w*.554,h*.82);
+ length=lerp(length,duo,pair);
+ length=lerp(length,w*.80,spine);
+
+ unit=length*q;
+ const P=Math.max(unit*3.6,640),s=unit/1000;
+ stage.style.perspective=P+'px';
+ const c=shade.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,w,h);
+ const ox=x*w,oy=y*h,shift=pair*unit*.437,dy=Math.min(22,unit*.029);
+ const contact=22*(1-pair)*Math.min(1,Math.abs(b/31))*Math.pow(Math.abs(cos(a-22)),8);
+ place(books[0],a,b,r,s,ox-shift,oy-dy*cos(r)*Math.abs(sin(b))+.018*shift,P,c,contact);
+ if(pair>.02){
+  books[1].el.style.display='block';books[1].el.style.opacity=clamp((pair-.24)/.6,0,1);
+  if(pair>.24)place(books[1],180,b,-r*.48,s,ox+shift+Math.pow(1-pair,2)*w,oy-.033*shift,P,c,0)
+ }else books[1].el.style.display='none';
+ let theta=Math.round(norm(a));if(theta===0&&a>359&&a<=360)theta=360;
+ turn.value=theta;get('.degrees').textContent=theta+'°';
+ zoom.value=Math.round(q*100);get('.percent').textContent=zoom.value+'%';
+ get('.readout').hidden=!(spine>.96&&w<640&&q<1.28);
+}
+function resize(){
+ w=desk.clientWidth;h=desk.clientHeight;if(!w||!h)return;
+ dpr=Math.min(2,window.devicePixelRatio||1);
+ for(let c of [surface,shade]){c.width=Math.round(w*dpr);c.height=Math.round(h*dpr)}
+ if(!surface.dataset.built||surface.dataset.built!==w+'x'+h){table();surface.dataset.built=w+'x'+h}draw();pic.style.display='none'
+}
+function setMode(v){
+ mode=v;labels.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===v)));
+}
+function status(t){get('.a11y').textContent=t}
+function playing(on){
+ active=on;play.textContent=on?'Pause':progress>0?'Resume':'Play 360°';
+ play.setAttribute('aria-pressed',String(on))
+}
+function stop(keep=false){
+ if(frameId)cancelAnimationFrame(frameId);frameId=0;anim=null;
+ if(!keep)progress=0;playing(false)
+}
+function next(yaw,start){return start+(norm(yaw-start+180)-180)}
+function animate(t){
+ if(!anim)return;
+ const v=anim,frac=clamp((t-v.start)/v.ms,0,1),e=smooth(frac);
+ state=v.from.map((n,i)=>lerp(n,v.to[i],e));draw();
+ if(frac<1){frameId=requestAnimationFrame(animate);return}
+ anim=null;frameId=0;v.end&&v.end()
+}
+function move(to,ms,end){
+ const from=state.slice();if(reduce&&ms<1600){state=to;draw();if(end)end();return}
+ anim={start:performance.now(),ms,from,to,end};frameId=requestAnimationFrame(animate);
+}
+function go(v){
+ stop();setMode(v);
+ const to=views[v].slice();to[0]=next(to[0],state[0]);
+ status(({table:'Table view',front:'Front cover. The Winter Canvas.',spine:'Eye Within Art. The Winter Canvas. 11 to 13 January 2027.',back:'Back cover. Woman with deer.',pair:'Front and back together.'})[v]);
+ move(to,Math.abs(to[0]-state[0])>115?980:780,()=>{state[0]=views[v][0];draw()})
+}
+let origin=0,clock=0;
+function cycle(time){
+ if(!active)return;
+ progress=clamp(time-clock,0,18000);
+ const knots=[[0,0],[3700,90],[4700,90],[8400,180],[10100,180],[13300,270],[13800,270],[18000,360]];
+ let k=1;while(k<knots.length-1&&progress>knots[k][0])k++;
+ const left=knots[k-1],right=knots[k],u=(progress-left[0])/(right[0]-left[0]);
+ const delta=lerp(left[1],right[1],smooth(u)),a=origin+delta;
+ state=[a,11+6*cos(a*2),-4*sin(a*2),0,1,0,0,0];draw();
+ if(progress>=18000){
+  progress=0;playing(false);frameId=0;setMode('front');status('Rotation complete. Front cover.');
+  state[0]=0;move(views.front.slice(),540);return
+ }
+ frameId=requestAnimationFrame(cycle)
+}
+function spin(){
+ if(active){stop(true);status('Rotation paused');return}
+ if(progress>0){playing(true);clock=performance.now()-progress;frameId=requestAnimationFrame(cycle);return}
+ stop();setMode('');playing(true);status('Rotating through front, spine, back and page edges');
+ origin=next(0,state[0]);move([origin,17,0,0,1,0,0,0],650,()=>{clock=performance.now();frameId=requestAnimationFrame(cycle)})
+}
+labels.forEach(b=>b.onclick=()=>go(b.dataset.view));play.onclick=spin;
+light.onclick=()=>{
+ lit=!lit;desk.classList.toggle('dusk',lit);
+ light.textContent=lit?'Daylight':'Evening light';light.setAttribute('aria-label',lit?'Switch to daylight':'Switch to evening light');
+ light.setAttribute('aria-pressed',String(lit));draw()
+};
+function single(){
+ if(state[3]>.001){state[3]=0;state[2]=0}
+ if(state[7]>.001){state[7]=0;state[2]=0}
+ setMode('')
+}
+function adjustZoom(q){
+ const before=state[4];state[4]=clamp(q,.75,2.4);
+ if(state[4]<=1.05){state[5]=state[6]=0}
+ else if(before){state[5]*=state[4]/before;state[6]*=state[4]/before}
+}
+turn.oninput=()=>{stop();single();state[0]=Number(turn.value);state[1]=0;state[2]=0;draw()};
+zoom.oninput=()=>{stop();adjustZoom(Number(zoom.value)/100);draw()};
+desk.addEventListener('wheel',e=>{
+ if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey)return;
+ e.preventDefault();stop();adjustZoom(state[4]*Math.exp(-e.deltaY*.005));draw()
+},{passive:false});
+let points=new Map(),lastTap=0,velocity=0,last=0,pan=false,startTime=0;
+function pairInfo(){
+ let [a,b]=Array.from(points.values());return [Math.hypot(a.x-b.x,a.y-b.y)||1,(a.x+b.x)/2,(a.y+b.y)/2]
+}
+function panBy(dx,dy){
+ const q=state[4],l=Math.max(.06,(q-1)*.48);
+ state[5]=clamp(state[5]+dx/w,-l,l);state[6]=clamp(state[6]+dy/h,-l,l);
+}
+desk.addEventListener('pointerdown',e=>{
+ if((e.button!==0&&e.button!==2)||points.size>=2)return;
+ stop();velocity=0;last=performance.now();startTime=last;
+ if(points.size===0){moved=0;pan=e.shiftKey||e.button===2||state[4]>1.12}else{moved=100;pan=true}
+ points.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ try{desk.setPointerCapture(e.pointerId)}catch{}
+ desk.classList.add('moving')
+});
+desk.addEventListener('contextmenu',e=>e.preventDefault());
+desk.addEventListener('pointermove',e=>{
+ if(!points.has(e.pointerId))return;
+ const old=points.get(e.pointerId),dx=e.clientX-old.x,dy=e.clientY-old.y,now=performance.now(),delta=Math.max(9,now-last);last=now;
+ const two=points.size===2?pairInfo():null;points.set(e.pointerId,{x:e.clientX,y:e.clientY});
+ moved+=Math.abs(dx)+Math.abs(dy);
+ if(two){const f=pairInfo();adjustZoom(state[4]*f[0]/two[0]);if(state[4]>1.05)panBy(f[1]-two[1],f[2]-two[2])}
+ else if(pan)panBy(dx,dy);
+ else if(moved>=3){
+  single();const deg=dx*250/Math.min(680,w);
+  state[0]+=deg;state[1]=clamp(state[1]-dy*158/h,-79,79);state[2]*=.94;
+  velocity=.48*velocity+.52*deg/delta
+ }
+ draw()
+});
+function lift(e){
+ if(!points.has(e.pointerId))return;
+ points.delete(e.pointerId);if(points.size)return;desk.classList.remove('moving');
+ const t=performance.now();
+ if(moved<5&&e.type==='pointerup'&&t-startTime<310){
+  if(t-lastTap<330&&lastTap){lastTap=0;go('table')}else lastTap=t;
+  return
+ }
+ if(!reduce&&t-last<80&&Math.abs(velocity)>.12&&!pan&&e.type==='pointerup'){
+  let nextState=state.slice();nextState[0]+=clamp(velocity*80,-78,78);move(nextState,360)
+ }
+}
+for(let name of ['pointerup','pointercancel','lostpointercapture'])desk.addEventListener(name,lift);
+function init(){
+ if(ready||!pic.naturalWidth)return;
+const brand=document.getElementById('wordmark'),ctx=brand.getContext('2d');
+ctx.drawImage(pic,216,114,224,55,0,0,224,55);
+const pixels=ctx.getImageData(0,0,224,55);
+for(let i=0;i<pixels.data.length;i+=4){
+ let mv=clamp((pixels.data[i+1]-45)*1.55,0,255);
+ pixels.data[i]=175;pixels.data[i+1]=17;pixels.data[i+2]=20;pixels.data[i+3]=mv
+}
+ctx.putImageData(pixels,0,0);
+ materials.front=cover(false);materials.back=cover(true);materials.spine=spinTexture();materials.pages=paperTexture();
+ books=[book(),book()];ready=true;resize();
+ if(w&&h)pic.style.display='none';
+ if('ResizeObserver'in window){new ResizeObserver(()=>{if(w!==desk.clientWidth||h!==desk.clientHeight)resize()}).observe(desk)}else window.addEventListener('resize',resize);
+}
+pic.addEventListener('load',init,{once:true});if(pic.complete)init();
+})();
+</script>
+</body>
+</html>
